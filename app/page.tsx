@@ -40,6 +40,7 @@ const projects: Project[] = [
     tags: ["Python", "PostgreSQL", "Redis", "MCP"],
     categories: ["Backend", "AI Systems"],
     visual: "backend",
+    href: "https://meridian-electronics-omega.vercel.app/",
   },
   {
     title: "Staid Global CMS",
@@ -49,7 +50,7 @@ const projects: Project[] = [
     image: "/images/Staid_CMS.png",
     tags: ["React", "Tailwind CSS", "MongoDB"],
     categories: ["Interfaces"],
-    href: "https://mercurius-fronted.vercel.app/auth",
+    href: "https://www.staidgloballtd.com/auth",
   },
   {
     title: "JCI ASO Website",
@@ -59,7 +60,7 @@ const projects: Project[] = [
     image: "/images/JCI_Aso.png",
     tags: ["React", "Node.js", "MongoDB"],
     categories: ["Interfaces"],
-    href: "https://jciaso.com/",
+    href: "https://jciaso.org/",
   },
   {
     title: "IMS Electrical Website",
@@ -69,6 +70,7 @@ const projects: Project[] = [
     image: "/images/ims.png",
     tags: ["React", "Responsive UI", "Service UX"],
     categories: ["Interfaces"],
+    href: "https://ims-new-hxw6.vercel.app/",
   },
 ];
 
@@ -87,7 +89,8 @@ const articles: Article[] = [
     type: "Research",
     date: "2026",
     readTime: "8 min read",
-    summary: "Architecture notes from building systems that route work between specialized agents.",
+    summary:
+      "Architecture notes from building systems that route work between specialized agents.",
     href: "https://medium.com/",
   },
   {
@@ -95,7 +98,8 @@ const articles: Article[] = [
     type: "Article",
     date: "2026",
     readTime: "6 min read",
-    summary: "A learning log connecting engineering practice to better models and decisions.",
+    summary:
+      "A learning log connecting engineering practice to better models and decisions.",
     href: "https://medium.com/",
   },
   {
@@ -103,7 +107,8 @@ const articles: Article[] = [
     type: "Article",
     date: "2025",
     readTime: "5 min read",
-    summary: "Practical notes on boundaries, contracts, and the small decisions that keep a backend maintainable.",
+    summary:
+      "Practical notes on boundaries, contracts, and the small decisions that keep a backend maintainable.",
     href: "https://medium.com/",
   },
   {
@@ -111,7 +116,8 @@ const articles: Article[] = [
     type: "Research",
     date: "2025",
     readTime: "10 min read",
-    summary: "Thinking through retrieval, evaluation, and the difference between a demo and a dependable feature.",
+    summary:
+      "Thinking through retrieval, evaluation, and the difference between a demo and a dependable feature.",
     href: "https://medium.com/",
   },
   {
@@ -119,7 +125,8 @@ const articles: Article[] = [
     type: "Article",
     date: "2024",
     readTime: "4 min read",
-    summary: "Why clarity at the edge of a product matters as much as the services behind it.",
+    summary:
+      "Why clarity at the edge of a product matters as much as the services behind it.",
     href: "https://medium.com/",
   },
 ];
@@ -146,7 +153,9 @@ export default function Home() {
     const project = String(formData.get("project") || "General enquiry");
     const message = String(formData.get("message") || "");
     const subject = encodeURIComponent(`${project} · portfolio enquiry`);
-    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\n\n${message}`,
+    );
     setContactStatus("Opening your email client...");
     window.location.href = `mailto:yusnaj21@gmail.com?subject=${subject}&body=${body}`;
   }
@@ -521,7 +530,12 @@ export default function Home() {
               <span>Featured research</span>
               <h3>{articles[0].title}</h3>
               <p>{articles[0].summary}</p>
-              <a className="text-link" href={articles[0].href} target="_blank" rel="noreferrer">
+              <a
+                className="text-link"
+                href={articles[0].href}
+                target="_blank"
+                rel="noreferrer"
+              >
                 Read on Medium ↗
               </a>
             </div>
@@ -533,12 +547,26 @@ export default function Home() {
             </div>
           </div>
           <div className="writing-list" key={writingPage}>
-            {(writingPage === 1 ? visibleArticles.slice(1) : visibleArticles).map((article) => (
+            {(writingPage === 1
+              ? visibleArticles.slice(1)
+              : visibleArticles
+            ).map((article) => (
               <article key={article.title}>
-                <div className="article-meta"><span>{article.type}</span><span>{article.date}</span><span>{article.readTime}</span></div>
+                <div className="article-meta">
+                  <span>{article.type}</span>
+                  <span>{article.date}</span>
+                  <span>{article.readTime}</span>
+                </div>
                 <h3>{article.title}</h3>
                 <p>{article.summary}</p>
-                <a className="text-link" href={article.href} target="_blank" rel="noreferrer">Read article ↗</a>
+                <a
+                  className="text-link"
+                  href={article.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Read article ↗
+                </a>
               </article>
             ))}
           </div>
@@ -548,14 +576,22 @@ export default function Home() {
               onClick={() => setWritingPage((page) => Math.max(1, page - 1))}
               disabled={writingPage === 1}
               aria-label="Previous page"
-            >← Previous</button>
-            <span>Page {writingPage} of {writingPageCount}</span>
+            >
+              ← Previous
+            </button>
+            <span>
+              Page {writingPage} of {writingPageCount}
+            </span>
             <button
               type="button"
-              onClick={() => setWritingPage((page) => Math.min(writingPageCount, page + 1))}
+              onClick={() =>
+                setWritingPage((page) => Math.min(writingPageCount, page + 1))
+              }
               disabled={writingPage === writingPageCount}
               aria-label="Next page"
-            >Next →</button>
+            >
+              Next →
+            </button>
           </nav>
         </div>
       </section>
@@ -570,19 +606,41 @@ export default function Home() {
             </p>
             <div className="contact-details">
               <a href="mailto:yusnaj21@gmail.com">yusnaj21@gmail.com ↗</a>
-              <a href="https://www.linkedin.com/in/najeeb-yusuf-muhammad/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-              <a href="https://github.com/Najeeb-Yusuf" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a
+                href="https://www.linkedin.com/in/najeeb-yusuf-muhammad/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn ↗
+              </a>
+              <a
+                href="https://github.com/Najeeb-Yusuf"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub ↗
+              </a>
             </div>
           </div>
           <form className="contact-form" onSubmit={handleContactSubmit}>
             <div className="form-row">
               <label>
                 Name
-                <input name="name" type="text" placeholder="Your name" required />
+                <input
+                  name="name"
+                  type="text"
+                  placeholder="Your name"
+                  required
+                />
               </label>
               <label>
                 Email
-                <input name="email" type="email" placeholder="you@example.com" required />
+                <input
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
               </label>
             </div>
             <label className="custom-select-label">
@@ -600,7 +658,11 @@ export default function Home() {
                   <span aria-hidden="true">⌄</span>
                 </button>
                 {projectOpen && (
-                  <div className="select-menu" role="listbox" aria-label="Project focus">
+                  <div
+                    className="select-menu"
+                    role="listbox"
+                    aria-label="Project focus"
+                  >
                     {contactOptions.map((option) => (
                       <button
                         key={option}
@@ -622,16 +684,27 @@ export default function Home() {
             </label>
             <label>
               Message
-              <textarea name="message" rows={4} placeholder="Tell me a little about the project..." required />
+              <textarea
+                name="message"
+                rows={4}
+                placeholder="Tell me a little about the project..."
+                required
+              />
             </label>
             <div className="form-submit-row">
-              <button className="button button-gold" type="submit">Send enquiry ↗</button>
+              <button className="button button-gold" type="submit">
+                Send enquiry ↗
+              </button>
               <span role="status">{contactStatus}</span>
             </div>
           </form>
         </div>
       </section>
-      <a className={`back-to-top ${scrolled ? "is-visible" : ""}`} href="#top" aria-label="Back to top">
+      <a
+        className={`back-to-top ${scrolled ? "is-visible" : ""}`}
+        href="#top"
+        aria-label="Back to top"
+      >
         <span>↑</span> Top
       </a>
       <footer className="footer">
@@ -647,8 +720,20 @@ export default function Home() {
             <a href="#writing">Writing</a>
           </nav>
           <div className="footer-socials">
-            <a href="https://github.com/Najeeb-Yusuf" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/najeeb-yusuf-muhammad/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a
+              href="https://github.com/Najeeb-Yusuf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/in/najeeb-yusuf-muhammad/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn ↗
+            </a>
           </div>
           <span className="footer-copy">© 2026 Yusuf Najeeb</span>
         </div>
