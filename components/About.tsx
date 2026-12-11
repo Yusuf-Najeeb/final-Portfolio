@@ -28,7 +28,7 @@ export default function About() {
         </div>
         <div className="about-body">
           <p>
-            I&apos;m Yusuf Najeeb, a full-stack developer and AI engineer. I
+            I&apos;m Najeeb Yusuf, a full-stack developer and AI engineer. I
             move comfortably from React and Next.js interfaces to Python and
             FastAPI services, agent workflows, RAG pipelines, and cloud
             deployment.

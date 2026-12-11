@@ -9,10 +9,11 @@ export const projects: Project[] = [
 ];
 export const filters = ["All", "AI Systems", "Backend", "Interfaces"];
 export const articles: Article[] = [
-  { title: "What a multi-agent system actually needs", type: "Research", date: "2026", readTime: "8 min read", summary: "Architecture notes from building systems that route work between specialized agents.", href: "https://medium.com/" },
-  { title: "Moving from software to data science", type: "Article", date: "2026", readTime: "6 min read", summary: "A learning log connecting engineering practice to better models and decisions.", href: "https://medium.com/" },
-  { title: "Designing APIs that stay useful as products grow", type: "Article", date: "2025", readTime: "5 min read", summary: "Practical notes on boundaries, contracts, and the small decisions that keep a backend maintainable.", href: "https://medium.com/" },
-  { title: "A field guide to grounded AI features", type: "Research", date: "2025", readTime: "10 min read", summary: "Thinking through retrieval, evaluation, and the difference between a demo and a dependable feature.", href: "https://medium.com/" },
-  { title: "The interface is part of the system", type: "Article", date: "2024", readTime: "4 min read", summary: "Why clarity at the edge of a product matters as much as the services behind it.", href: "https://medium.com/" },
+  { title: "Frontend Technologies", type: "Article", date: "2024", readTime: "5 min read", summary: "The three technologies that shape modern frontend development and how they work together.", href: "https://medium.com/@yusnaj21/frontend-technologies-9ef14f7b5be1?sharedUserId=yusnaj21" },
+  { title: "Beyond the Grades: Understanding Student Performance", type: "Research", date: "2024", readTime: "8 min read", summary: "Looking beyond scores to understand the factors that shape student performance.", href: "https://medium.com/@yusnaj21/beyond-the-grades-understanding-student-performance-12c565acbb5e?sharedUserId=yusnaj21" },
+  { title: "The Cost of Solving Problems the Wrong Way in Engineering", type: "Article", date: "2026", readTime: "10 min read", summary: "A practical reflection on Big-O, data structures, algorithms, and choosing efficient solutions.", href: "https://medium.com/@yusnaj21/the-cost-of-solving-problems-the-wrong-way-in-engineering-99b5d32acc9d" },
+  { title: "Data Storytelling", type: "Article", date: "2025", readTime: "6 min read", summary: "Exploring how clear narratives can make data easier to understand and act on.", href: "https://medium.com/@yusnaj21/data-storytelling-f3074b6c8db8" },
+  { title: "Why Research Feels So Hard", type: "Research", date: "2026", readTime: "6 min read", summary: "Learning to approach research with curiosity, focus, and a clearer sense of purpose.", href: "https://medium.com/@yusnaj21/why-research-feels-so-hard-69bb45083741" },
+  { title: "Week 1: How Does a Machine Learn Anything?", type: "Research", date: "2025", readTime: "5 min read", summary: "The first step in a learning journey through data science and machine learning.", href: "https://medium.com/@yusnaj21/week-1-how-does-a-machine-learn-anything-10b9e024c7b2" },
 ];
 export const contactOptions = ["Full-stack product", "AI engineering", "Backend system", "Interface design", "Something else"];

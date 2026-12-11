@@ -3,8 +3,8 @@ export default function Footer() {
     <footer className="footer">
       <div className="wrap footer-row">
         <a className="wordmark" href="#top" aria-label="Back to top">
-          <span className="monogram">YN</span>
-          <span>YUSUF NAJEEB</span>
+          <span className="monogram">NY</span>
+          <span>NAJEEB YUSUF</span>
         </a>
         <nav aria-label="Footer navigation">
           <a href="#about">About</a>
@@ -28,7 +28,7 @@ export default function Footer() {
             LinkedIn ↗
           </a>
         </div>
-        <span className="footer-copy">© 2026 Yusuf Najeeb</span>
+        <span className="footer-copy">© 2026 Najeeb Yusuf</span>
       </div>
     </footer>
   );

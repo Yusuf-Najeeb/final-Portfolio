@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Yusuf Najeeb | Full Stack Developer & AI Engineer",
+  title: "Najeeb Yusuf | Full Stack Developer & AI Engineer",
   description:
-    "Yusuf Najeeb builds production-ready web systems, AI workflows, and clear interfaces.",
+    "Najeeb Yusuf builds production-ready web systems, AI workflows, and clear interfaces.",
   openGraph: {
-    title: "Yusuf Najeeb | Full Stack Developer & AI Engineer",
+    title: "Najeeb Yusuf | Full Stack Developer & AI Engineer",
     description: "Serious software for real-world problems.",
     type: "website",
   },
