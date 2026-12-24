@@ -1,3 +1,5 @@
+import { Code2, Database, PanelsTopLeft, Sparkles } from "lucide-react";
+
 export default function Expertise() {
   return (
     <section className="section ink expertise-section" id="expertise">
@@ -17,7 +19,7 @@ export default function Expertise() {
         <div className="expertise-grid">
           <article className="expertise-card card-build">
             <div className="expertise-card-head">
-              <span className="icon">&lt;/&gt;</span>
+              <span className="icon" aria-hidden="true"><Code2 size={21} strokeWidth={1.8} /></span>
               <span className="card-index">01</span>
             </div>
             <h3>Full-Stack Systems</h3>
@@ -33,7 +35,7 @@ export default function Expertise() {
           </article>
           <article className="expertise-card card-ai">
             <div className="expertise-card-head">
-              <span className="icon">✳</span>
+              <span className="icon" aria-hidden="true"><Sparkles size={21} strokeWidth={1.8} /></span>
               <span className="card-index">02</span>
             </div>
             <h3>AI Engineering</h3>
@@ -49,7 +51,7 @@ export default function Expertise() {
           </article>
           <article className="expertise-card card-data">
             <div className="expertise-card-head">
-              <span className="icon">▦</span>
+              <span className="icon" aria-hidden="true"><Database size={21} strokeWidth={1.8} /></span>
               <span className="card-index">03</span>
             </div>
             <h3>Data &amp; Infrastructure</h3>
@@ -65,7 +67,7 @@ export default function Expertise() {
           </article>
           <article className="expertise-card card-product">
             <div className="expertise-card-head">
-              <span className="icon">⌁</span>
+              <span className="icon" aria-hidden="true"><PanelsTopLeft size={21} strokeWidth={1.8} /></span>
               <span className="card-index">04</span>
             </div>
             <h3>Product Interfaces</h3>

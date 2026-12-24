@@ -2,7 +2,7 @@ export default function About() {
   return (
     <section className="section light about-section" id="about">
       <div className="about-schematic" aria-hidden="true">
-        <svg viewBox="0 0 720 420" role="presentation">
+          <svg viewBox="0 0 720 420" role="presentation" aria-hidden="true" focusable="false">
           <path d="M38 314 C146 236 168 112 296 154 S470 302 676 78" />
           <path d="M44 352 H670" />
           <path d="M92 82 V352 M92 82 H142" />
