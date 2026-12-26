@@ -153,7 +153,9 @@ button {
   border: 1px solid rgba(245, 241, 232, 0.18);
   border-top: 3px solid var(--gold);
   border-radius: 20px;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45), 12px 12px 0 rgba(27, 182, 201, 0.1);
+  box-shadow:
+    0 24px 80px rgba(0, 0, 0, 0.45),
+    12px 12px 0 rgba(27, 182, 201, 0.1);
   animation: twin-dialog-in 220ms ease both;
 }
 .twin-dialog-header {
@@ -172,7 +174,9 @@ button {
 .twin-dialog-title h2 {
   margin: 0;
   color: var(--paper);
-  font: 600 1.05rem/1.2 "Space Grotesk", sans-serif;
+  font:
+    600 1.05rem/1.2 "Space Grotesk",
+    sans-serif;
   letter-spacing: -0.02em;
 }
 .twin-dialog-title p {
@@ -199,7 +203,10 @@ button {
   border: 1px solid rgba(245, 241, 232, 0.22);
   border-radius: 50%;
   cursor: pointer;
-  transition: color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
 }
 .twin-close:hover {
   color: var(--paper);
@@ -215,7 +222,11 @@ button {
   align-content: start;
   gap: 16px;
   padding: 26px 24px;
-  background: linear-gradient(135deg, rgba(27, 182, 201, 0.04), transparent 40%);
+  background: linear-gradient(
+    135deg,
+    rgba(27, 182, 201, 0.04),
+    transparent 40%
+  );
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
@@ -227,7 +238,9 @@ button {
   padding: 14px 16px;
   border: 1px solid rgba(245, 241, 232, 0.12);
   border-radius: 14px;
-  font: 400 0.94rem/1.6 "DM Sans", sans-serif;
+  font:
+    400 0.94rem/1.6 "DM Sans",
+    sans-serif;
   animation: twin-message-in 180ms ease both;
 }
 .twin-message.assistant {
@@ -246,7 +259,9 @@ button {
 .twin-message-label {
   display: block;
   margin-bottom: 6px;
-  font: 500 0.62rem "IBM Plex Mono", monospace;
+  font:
+    500 0.62rem "IBM Plex Mono",
+    monospace;
   letter-spacing: 0.12em;
   color: var(--cyan);
 }
@@ -271,8 +286,12 @@ button {
   border-radius: 50%;
   animation: twin-bounce 900ms ease-in-out infinite;
 }
-.twin-typing i:nth-child(2) { animation-delay: 120ms; }
-.twin-typing i:nth-child(3) { animation-delay: 240ms; }
+.twin-typing i:nth-child(2) {
+  animation-delay: 120ms;
+}
+.twin-typing i:nth-child(3) {
+  animation-delay: 240ms;
+}
 .twin-composer {
   display: flex;
   gap: 10px;
@@ -286,12 +305,18 @@ button {
   background: rgba(245, 241, 232, 0.06);
   border: 1px solid rgba(245, 241, 232, 0.18);
   border-radius: 11px;
-  font: 400 0.92rem/1.4 "DM Sans", sans-serif;
+  font:
+    400 0.92rem/1.4 "DM Sans",
+    sans-serif;
   padding: 12px 13px;
   outline: 0;
 }
-.twin-composer input::placeholder { color: #777d87; }
-.twin-composer input:focus { border-color: var(--gold); }
+.twin-composer input::placeholder {
+  color: #777d87;
+}
+.twin-composer input:focus {
+  border-color: var(--gold);
+}
 .twin-composer button {
   width: 44px;
   display: grid;
@@ -301,13 +326,18 @@ button {
   border: 1px solid var(--gold);
   border-radius: 11px;
   cursor: pointer;
-  transition: background 180ms ease, transform 180ms ease;
+  transition:
+    background 180ms ease,
+    transform 180ms ease;
 }
 .twin-composer button:hover:not(:disabled) {
   background: var(--paper);
   transform: translate(2px, 2px);
 }
-.twin-composer button:disabled { opacity: 0.42; cursor: not-allowed; }
+.twin-composer button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
 .twin-disclaimer {
   margin: 0;
   padding: 0 24px 20px;
@@ -335,7 +365,9 @@ button {
   align-items: center;
   justify-content: space-between;
   color: var(--paper);
-  font: 600 0.82rem/1.3 "Space Grotesk", sans-serif;
+  font:
+    600 0.82rem/1.3 "Space Grotesk",
+    sans-serif;
 }
 .twin-handoff-heading button {
   width: 26px;
@@ -351,7 +383,9 @@ button {
 .twin-handoff-step {
   margin: 0;
   color: #c9cdd3;
-  font: 500 0.84rem/1.4 "DM Sans", sans-serif;
+  font:
+    500 0.84rem/1.4 "DM Sans",
+    sans-serif;
 }
 .twin-handoff input,
 .twin-handoff textarea {
@@ -360,7 +394,9 @@ button {
   border-radius: 9px;
   background: rgba(245, 241, 232, 0.055);
   color: var(--paper);
-  font: 400 0.84rem/1.4 "DM Sans", sans-serif;
+  font:
+    400 0.84rem/1.4 "DM Sans",
+    sans-serif;
   padding: 10px 12px;
   outline: 0;
   resize: vertical;
@@ -380,7 +416,9 @@ button {
   background: var(--gold);
   color: var(--ink);
   cursor: pointer;
-  font: 700 0.78rem "Space Grotesk", sans-serif;
+  font:
+    700 0.78rem "Space Grotesk",
+    sans-serif;
 }
 .twin-handoff-submit:disabled {
   cursor: wait;
@@ -409,14 +447,18 @@ button {
 }
 .twin-handoff-review dt {
   color: var(--cyan);
-  font: 500 0.62rem "IBM Plex Mono", monospace;
+  font:
+    500 0.62rem "IBM Plex Mono",
+    monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 .twin-handoff-review dd {
   margin: 0;
   color: #d2d5da;
-  font: 400 0.84rem/1.45 "DM Sans", sans-serif;
+  font:
+    400 0.84rem/1.45 "DM Sans",
+    sans-serif;
   overflow-wrap: anywhere;
 }
 .twin-handoff-success {
@@ -427,7 +469,9 @@ button {
 }
 .twin-handoff-success strong {
   color: var(--gold);
-  font: 600 1rem "Space Grotesk", sans-serif;
+  font:
+    600 1rem "Space Grotesk",
+    sans-serif;
 }
 .twin-handoff-success button {
   width: fit-content;
@@ -437,7 +481,9 @@ button {
   background: transparent;
   color: var(--gold);
   cursor: pointer;
-  font: 500 0.76rem "IBM Plex Mono", monospace;
+  font:
+    500 0.76rem "IBM Plex Mono",
+    monospace;
   text-decoration: underline;
 }
 .sent-modal {
@@ -458,7 +504,9 @@ button {
   border-top: 3px solid var(--gold);
   border-radius: 20px;
   background: #111216;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45), 12px 12px 0 rgba(27, 182, 201, 0.1);
+  box-shadow:
+    0 24px 80px rgba(0, 0, 0, 0.45),
+    12px 12px 0 rgba(27, 182, 201, 0.1);
   animation: twin-dialog-in 220ms ease both;
 }
 .sent-mark {
@@ -476,7 +524,9 @@ button {
 .sent-dialog h3 {
   margin: 10px 0 12px;
   color: var(--paper);
-  font: 600 clamp(1.7rem, 4vw, 2.4rem)/1 "Space Grotesk", sans-serif;
+  font:
+    600 clamp(1.7rem, 4vw, 2.4rem)/1 "Space Grotesk",
+    sans-serif;
   letter-spacing: -0.05em;
 }
 .sent-dialog p:not(.eyebrow) {
@@ -498,10 +548,15 @@ button {
   border: 1px solid var(--gold);
   border-radius: 999px;
   box-shadow: 0 12px 30px rgba(10, 10, 12, 0.24);
-  font: 700 0.78rem/1 "Space Grotesk", sans-serif;
+  font:
+    700 0.78rem/1 "Space Grotesk",
+    sans-serif;
   letter-spacing: 0.01em;
   cursor: pointer;
-  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
 }
 .floating-tools.has-top-button .twin-launcher {
   transform: translateX(-12px);
@@ -552,12 +607,54 @@ button {
   padding-right: 0;
   border-color: transparent;
 }
-@keyframes twin-fade-in { from { opacity: 0; } to { opacity: 1; } }
-@keyframes twin-dialog-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
-@keyframes twin-message-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes twin-bounce { 0%, 100% { transform: translateY(0); opacity: 0.45; } 50% { transform: translateY(-3px); opacity: 1; } }
+@keyframes twin-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes twin-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes twin-message-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes twin-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
-  .twin-modal, .twin-dialog, .twin-message, .twin-typing i, .twin-launcher { animation: none; transition: none; }
+  .twin-modal,
+  .twin-dialog,
+  .twin-message,
+  .twin-typing i,
+  .twin-launcher {
+    animation: none;
+    transition: none;
+  }
 }
 .hero {
   --hero-offset: 82px;
@@ -592,7 +689,7 @@ button {
   font-style: normal;
 }
 .hero-summary {
-  max-width: 360px;
+  /* max-width: 460px; */
   color: #bbc0ca;
   line-height: 1.6;
   margin: 0 0 9px;
@@ -1924,7 +2021,7 @@ button {
     padding-top: 170px;
   }
   .hero-summary {
-    max-width: 500px;
+    max-width: 600px;
   }
   .expertise-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1984,7 +2081,9 @@ button {
   .twin-dialog {
     max-height: calc(100dvh - 28px);
     border-radius: 18px;
-    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.42), 7px 7px 0 rgba(27, 182, 201, 0.1);
+    box-shadow:
+      0 18px 55px rgba(0, 0, 0, 0.42),
+      7px 7px 0 rgba(27, 182, 201, 0.1);
   }
   .twin-dialog-header,
   .twin-messages,
@@ -2100,4 +2199,8 @@ button {
   .expertise-wind {
     animation: none;
   }
+}
+
+.page-icon {
+  font-size: 1rem;
 }

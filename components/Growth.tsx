@@ -4,11 +4,11 @@ export default function Growth() {
       <div className="wrap">
         <div className="growth-intro">
           <div>
-            <h2>More range. More responsibility.</h2>
+            <h2>Notes from the Workbench...</h2>
           </div>
           <p className="growth-summary">
-            The work has moved from making interfaces work to understanding the
-            systems, data, and decisions underneath them.
+            What I'm learning in public: data science, algorithms and the
+            thinking behind efficient code.
           </p>
         </div>
         <div className="growth-track">
@@ -52,8 +52,9 @@ export default function Growth() {
             </div>
             <h3>Intelligent products</h3>
             <p>
-              Extending the engineering foundation into AI systems and data
-              science: better workflows, better evidence, better decisions.
+              Building multi-agent systems and RAG pipelines, and adding the
+              data foundation (SQL, Pandas, evaluation) to measure whether they
+              actually work.
             </p>
             <div className="growth-tags">
               <span>AI engineering</span>

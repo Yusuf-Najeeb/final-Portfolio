@@ -44,9 +44,9 @@ export const projects: Project[] = [
     description:
       "A responsive operations dashboard for tracking customers, staff, and internal activity with actionable data views.",
     image: "/images/Staid_CMS.png",
-    tags: ["React", "Tailwind CSS", "MongoDB"],
+    tags: ["NextJS", "Tailwind CSS", "MongoDB"],
     categories: ["Interfaces"],
-    href: "https://mercurius-fronted.vercel.app/auth",
+    href: "https://staidgloballtd.com/auth",
   },
   {
     title: "JCI ASO Website",
@@ -54,7 +54,7 @@ export const projects: Project[] = [
     description:
       "A chapter website focused on clean content structure, responsive layouts, and a smooth public experience.",
     image: "/images/JCI_Aso.png",
-    tags: ["React", "Node.js", "MongoDB"],
+    tags: ["NextJS", "Node.js", "MongoDB"],
     categories: ["Interfaces"],
     href: "https://jciaso.org/",
   },

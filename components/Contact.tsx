@@ -2,7 +2,8 @@
 import { type FormEvent, useState } from "react";
 import { contactOptions } from "../lib/content";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://portfolio-jb3p.onrender.com";
+const API_URL =
+  process.env.NEXT_PUBLIC_API_URL || "https://portfolio-jb3p.onrender.com";
 
 export default function Contact() {
   const [status, setStatus] = useState("");
@@ -37,8 +38,11 @@ export default function Contact() {
           message,
         }),
       });
-      const result: { detail?: string; notified?: boolean } = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(result.detail || "Message could not be sent");
+      const result: { detail?: string; notified?: boolean } = await response
+        .json()
+        .catch(() => ({}));
+      if (!response.ok)
+        throw new Error(result.detail || "Message could not be sent");
 
       form.reset();
       setProjectFocus("");
@@ -50,7 +54,8 @@ export default function Contact() {
       );
       setSent(true);
     } catch (error) {
-      const detail = error instanceof Error ? error.message : "Message could not be sent";
+      const detail =
+        error instanceof Error ? error.message : "Message could not be sent";
       setSendError(`${detail}. Please try again or email Najeeb directly.`);
       setStatus("");
     } finally {
@@ -63,8 +68,14 @@ export default function Contact() {
         <div className="contact-copy">
           <h2>Let&apos;s build something useful.</h2>
           <p>
-            Available for thoughtful product work, AI engineering, and
-            full-stack systems.
+            Open to part-time and contract work in AI engineering and full-stack
+            development. I reply within 48 hours.&nbsp;
+            <a
+              rel="noreferrer"
+              href="https://drive.google.com/file/d/1AlxztSIWXWBXVe7SSwRYPXUVFVBVjDcs/view?usp=drivesdk"
+            >
+              CV (PDF) ↗
+            </a>
           </p>
           <div className="contact-details">
             <a href="mailto:yusnaj21@gmail.com">yusnaj21@gmail.com ↗</a>
@@ -149,24 +160,44 @@ export default function Contact() {
             />
           </label>
           <div className="form-submit-row">
-            <button className="button button-gold" type="submit" disabled={isSending}>
+            <button
+              className="button button-gold"
+              type="submit"
+              disabled={isSending}
+            >
               {isSending ? "Sending..." : "Send enquiry ↗"}
             </button>
             <span role="status">{status}</span>
           </div>
-          {sendError && <p className="form-error" role="alert">{sendError}</p>}
+          {sendError && (
+            <p className="form-error" role="alert">
+              {sendError}
+            </p>
+          )}
         </form>
       </div>
       {sent && (
         <div className="sent-modal" role="presentation">
-          <section className="sent-dialog" role="dialog" aria-modal="true" aria-labelledby="sent-title">
-            <span className="sent-mark" aria-hidden="true">✓</span>
+          <section
+            className="sent-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="sent-title"
+          >
+            <span className="sent-mark" aria-hidden="true">
+              ✓
+            </span>
             <p className="eyebrow">Message received</p>
             <h3 id="sent-title">Thanks for reaching out.</h3>
             <p>
-              {sentNotice || "Your message has been received. Najeeb will review the details and follow up soon."}
+              {sentNotice ||
+                "Your message has been received. Najeeb will review the details and follow up soon."}
             </p>
-            <button className="button button-gold" type="button" onClick={() => setSent(false)}>
+            <button
+              className="button button-gold"
+              type="button"
+              onClick={() => setSent(false)}
+            >
               Done
             </button>
           </section>

@@ -19,8 +19,9 @@ export default function Hero() {
           </div>
         </div>
         <p className="hero-summary">
-          I build production-ready web systems, AI workflows, and clear
-          interfaces. I also write about what I learn along the way.
+          Full-stack developer and AI engineer based in Abuja GMT +1. I build
+          multi-agent AI systems, RAG pipelines and production web apps, and I'm
+          open to remote and part-time work.
         </p>
       </div>
     </section>
