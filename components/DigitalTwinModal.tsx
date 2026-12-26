@@ -16,7 +16,7 @@ type DigitalTwinModalProps = {
   onClose: () => void;
 };
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://portfolio-jb3p.onrender.com";
 
 export default function DigitalTwinModal({ open, onClose }: DigitalTwinModalProps) {
   const [input, setInput] = useState("");
