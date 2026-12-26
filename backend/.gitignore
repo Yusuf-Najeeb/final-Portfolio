@@ -1,0 +1,4 @@
+.env*
+data/*.db
+lambda-deployment.zip
+lambda-package/

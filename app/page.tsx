@@ -11,9 +11,12 @@ import Header from "../components/Header";
 import Hero from "../components/Hero";
 import Work from "../components/Work";
 import Writing from "../components/Writing";
+import DigitalTwinModal from "../components/DigitalTwinModal";
+import DigitalTwinLauncher from "../components/DigitalTwinLauncher";
 
 export default function Home() {
   const [scrolled, setScrolled] = useState(false);
+  const [twinOpen, setTwinOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -32,8 +35,12 @@ export default function Home() {
       <Growth />
       <Writing />
       <Contact />
-      <BackToTop visible={scrolled} />
       <Footer />
+      <div className={`floating-tools ${scrolled ? "has-top-button" : ""}`}>
+        <DigitalTwinLauncher onOpen={() => setTwinOpen(true)} />
+        <BackToTop visible={scrolled} />
+      </div>
+      <DigitalTwinModal open={twinOpen} onClose={() => setTwinOpen(false)} />
     </main>
   );
 }

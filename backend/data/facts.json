@@ -1,0 +1,72 @@
+{
+  "full_name": "Najeeb Yusuf",
+  "name": "Najeeb",
+  "current_role": "AI Engineer, Data Scientist, and Full-Stack Developer",
+  "location": "Abuja, Nigeria",
+  "email": "yusnaj21@gmail.com",
+  "linkedin": "linkedin.com/in/najeeb-yusuf-muhammad",
+  "portfolio": "najeeb.ulla.vercel.app",
+  "years_experience": 5,
+  "specialties": [
+    "AI Engineering",
+    "Data Science and Analysis",
+    "Full-Stack Development",
+    "Agentic AI",
+    "Generative AI",
+    "RAG Pipelines",
+    "MLOps",
+    "Backend Systems",
+    "React and Next.js",
+    "Python and FastAPI",
+    "Data-Informed Product Decisions"
+  ],
+  "training_context": "Recent data science training has expanded Najeeb's work into data analysis, predictive AI, machine-learning workflows, and analytics.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Biology, General",
+      "institution": "University of Abuja",
+      "year": "2017-2021"
+    },
+    {
+      "degree": "Computer Science Diploma",
+      "institution": "University of Abuja",
+      "year": "2026-2027"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Generative Artificial Intelligence Academy (GAIA)",
+      "role": "Full-Stack Developer",
+      "period": "October 2024-Present"
+    },
+    {
+      "organization": "Astound Innovation Hub",
+      "role": "Technical Lead",
+      "period": "January 2024-April 2024"
+    },
+    {
+      "organization": "TIIDELab",
+      "role": "Frontend Developer",
+      "period": "June 2023-April 2024"
+    },
+    {
+      "organization": "Smart Kids Zone",
+      "role": "Operations Manager",
+      "period": "August 2020-July 2023"
+    }
+  ],
+  "featured_projects": [
+    "Mortgage AI Advisory Platform",
+    "Meridian Electronics AI Backend",
+    "Bitmedics health-management system"
+  ],
+  "certifications": [
+    "Agentic AI Engineer Mastery with Andela",
+    "IT Support Specialist",
+    "Introduction to AI and Machine Learning on Google Cloud",
+    "Programming Foundations: Fundamentals",
+    "Programming Foundations: Databases",
+    "Succeeding in Web Development: Full Stack and Front End",
+    "HTML Essential Training"
+  ]
+}

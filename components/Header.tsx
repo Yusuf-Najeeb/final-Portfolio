@@ -12,8 +12,8 @@ export default function Header({ scrolled }: HeaderProps) {
         <a href="#work">Work</a>
         <a href="#writing">Writing</a>
       </nav>
-      <a className="header-cta" href="mailto:yusnaj21@gmail.com">
-        Start a conversation <span>↗</span>
+      <a className="header-cta" href="#contact">
+        Let&apos;s talk <span>↗</span>
       </a>
     </header>
   );

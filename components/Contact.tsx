@@ -2,23 +2,60 @@
 import { type FormEvent, useState } from "react";
 import { contactOptions } from "../lib/content";
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+
 export default function Contact() {
   const [status, setStatus] = useState("");
   const [projectFocus, setProjectFocus] = useState("");
   const [projectOpen, setProjectOpen] = useState(false);
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  const [isSending, setIsSending] = useState(false);
+  const [sent, setSent] = useState(false);
+  const [sentNotice, setSentNotice] = useState("");
+  const [sendError, setSendError] = useState("");
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (isSending) return;
+    const form = event.currentTarget;
     const data = new FormData(event.currentTarget);
     const name = String(data.get("name") || "");
     const email = String(data.get("email") || "");
     const project = String(data.get("project") || "General enquiry");
     const message = String(data.get("message") || "");
-    const subject = encodeURIComponent(`${project} · portfolio enquiry`);
-    const body = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\n\n${message}`,
-    );
-    setStatus("Opening your email client...");
-    window.location.href = `mailto:yusnaj21@gmail.com?subject=${subject}&body=${body}`;
+
+    setStatus("Sending...");
+    setSendError("");
+    setIsSending(true);
+    try {
+      const response = await fetch(`${API_URL}/handoff`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          question: project,
+          message,
+        }),
+      });
+      const result: { detail?: string; notified?: boolean } = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.detail || "Message could not be sent");
+
+      form.reset();
+      setProjectFocus("");
+      setStatus("");
+      setSentNotice(
+        result.notified === false
+          ? "Your message was received and saved. Email notification is currently pending."
+          : "Your message has been sent to Najeeb. He’ll review the details and get back to you soon.",
+      );
+      setSent(true);
+    } catch (error) {
+      const detail = error instanceof Error ? error.message : "Message could not be sent";
+      setSendError(`${detail}. Please try again or email Najeeb directly.`);
+      setStatus("");
+    } finally {
+      setIsSending(false);
+    }
   }
   return (
     <section className="contact ink" id="contact">
@@ -112,13 +149,29 @@ export default function Contact() {
             />
           </label>
           <div className="form-submit-row">
-            <button className="button button-gold" type="submit">
-              Send enquiry ↗
+            <button className="button button-gold" type="submit" disabled={isSending}>
+              {isSending ? "Sending..." : "Send enquiry ↗"}
             </button>
             <span role="status">{status}</span>
           </div>
+          {sendError && <p className="form-error" role="alert">{sendError}</p>}
         </form>
       </div>
+      {sent && (
+        <div className="sent-modal" role="presentation">
+          <section className="sent-dialog" role="dialog" aria-modal="true" aria-labelledby="sent-title">
+            <span className="sent-mark" aria-hidden="true">✓</span>
+            <p className="eyebrow">Message received</p>
+            <h3 id="sent-title">Thanks for reaching out.</h3>
+            <p>
+              {sentNotice || "Your message has been received. Najeeb will review the details and follow up soon."}
+            </p>
+            <button className="button button-gold" type="button" onClick={() => setSent(false)}>
+              Done
+            </button>
+          </section>
+        </div>
+      )}
     </section>
   );
 }

@@ -1,8 +1,12 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 
 const FEED_URL = "https://medium.com/feed/@yusnaj21";
 const OUTPUT_PATH = resolve(process.cwd(), "data/articles.json");
+const OVERRIDES_PATH = resolve(process.cwd(), "data/article-overrides.json");
+const overrides = existsSync(OVERRIDES_PATH)
+  ? JSON.parse(readFileSync(OVERRIDES_PATH, "utf8"))
+  : {};
 
 function decodeXml(value = "") {
   return value
@@ -29,6 +33,37 @@ function stripHtml(value) {
     .trim();
 }
 
+function canonicalizeUrl(value) {
+  try {
+    const url = new URL(value);
+    url.search = "";
+    url.hash = "";
+    return url.toString();
+  } catch {
+    return value;
+  }
+}
+
+function getSummary(content, title) {
+  const minimumLength = 90;
+  const maximumLength = 220;
+  const paragraphs = [...content.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
+    .map(([, paragraph]) => stripHtml(paragraph))
+    .filter(Boolean);
+  const titleLower = title.toLowerCase();
+  const usableParagraphs = paragraphs.filter(
+    (paragraph) =>
+      paragraph.length >= minimumLength &&
+      !paragraph.toLowerCase().startsWith(titleLower),
+  );
+  const summary = usableParagraphs[0] || paragraphs.slice(0, 2).join(" ");
+
+  const cleaned = (summary || stripHtml(content)).trim();
+  if (cleaned.length <= maximumLength) return cleaned;
+
+  return `${cleaned.slice(0, maximumLength).replace(/\s+\S*$/, "")}…`;
+}
+
 function getCoverImage(content) {
   const imageMatch = content.match(/<img[^>]+src=["']([^"']+)["']/i);
   return imageMatch?.[1] ?? "";
@@ -48,25 +83,33 @@ if (!response.ok) {
 }
 
 const xml = await response.text();
-const articles = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)].map(
-  ([, item]) => {
+const seenUrls = new Set();
+const articles = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)]
+  .map(([, item]) => {
     const content =
       getTag(item, "content:encoded") || getTag(item, "description");
     const published = new Date(getTag(item, "pubDate"));
+    const title = stripHtml(getTag(item, "title"));
+    const href = canonicalizeUrl(getTag(item, "link"));
+    const override = overrides[href] ?? {};
 
     return {
-      title: stripHtml(getTag(item, "title")),
-      type: "Article",
+      title,
+      type: override.type === "Research" ? "Research" : "Article",
       date: Number.isNaN(published.getTime())
         ? ""
         : String(published.getUTCFullYear()),
       readTime: getReadTime(content),
-      summary: stripHtml(content).slice(0, 220).trim(),
-      href: getTag(item, "link"),
+      summary: override.summary || getSummary(content, title),
+      href,
       image: getCoverImage(content),
     };
-  },
-);
+  })
+  .filter((article) => {
+    if (!article.href || seenUrls.has(article.href)) return false;
+    seenUrls.add(article.href);
+    return true;
+  });
 
 if (articles.length === 0) {
   throw new Error("Medium RSS feed returned no articles");

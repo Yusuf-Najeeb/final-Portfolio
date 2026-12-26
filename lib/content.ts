@@ -56,7 +56,7 @@ export const projects: Project[] = [
     image: "/images/JCI_Aso.png",
     tags: ["React", "Node.js", "MongoDB"],
     categories: ["Interfaces"],
-    href: "https://jciaso.com/",
+    href: "https://jciaso.org/",
   },
   {
     title: "IMS Electrical Website",

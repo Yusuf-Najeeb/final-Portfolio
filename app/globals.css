@@ -124,16 +124,452 @@ button {
 .header-cta:hover span {
   transform: translate(3px, -3px) rotate(8deg);
 }
+.header-cta {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.modal-open {
+  overflow: hidden;
+}
+.twin-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background: rgba(10, 10, 12, 0.78);
+  backdrop-filter: blur(12px);
+  animation: twin-fade-in 180ms ease both;
+}
+.twin-dialog {
+  width: min(560px, 100%);
+  max-height: min(720px, calc(100vh - 48px));
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  overflow: hidden;
+  background: #111216;
+  border: 1px solid rgba(245, 241, 232, 0.18);
+  border-top: 3px solid var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45), 12px 12px 0 rgba(27, 182, 201, 0.1);
+  animation: twin-dialog-in 220ms ease both;
+}
+.twin-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 24px;
+  border-bottom: 1px solid rgba(245, 241, 232, 0.12);
+}
+.twin-dialog-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.twin-dialog-title h2 {
+  margin: 0;
+  color: var(--paper);
+  font: 600 1.05rem/1.2 "Space Grotesk", sans-serif;
+  letter-spacing: -0.02em;
+}
+.twin-dialog-title p {
+  margin: 4px 0 0;
+  color: #9298a2;
+  font-size: 0.76rem;
+}
+.twin-avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  background: var(--gold);
+  border-radius: 50%;
+}
+.twin-close {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  color: #aeb4bd;
+  background: transparent;
+  border: 1px solid rgba(245, 241, 232, 0.22);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+.twin-close:hover {
+  color: var(--paper);
+  border-color: var(--gold);
+  background: rgba(201, 166, 107, 0.12);
+  transform: rotate(90deg);
+}
+.twin-messages {
+  min-height: 330px;
+  max-height: 470px;
+  overflow-y: auto;
+  display: grid;
+  align-content: start;
+  gap: 16px;
+  padding: 26px 24px;
+  background: linear-gradient(135deg, rgba(27, 182, 201, 0.04), transparent 40%);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.twin-messages::-webkit-scrollbar {
+  display: none;
+}
+.twin-message {
+  max-width: 86%;
+  padding: 14px 16px;
+  border: 1px solid rgba(245, 241, 232, 0.12);
+  border-radius: 14px;
+  font: 400 0.94rem/1.6 "DM Sans", sans-serif;
+  animation: twin-message-in 180ms ease both;
+}
+.twin-message.assistant {
+  justify-self: start;
+  color: #d2d5da;
+  background: rgba(245, 241, 232, 0.055);
+  border-top-left-radius: 5px;
+}
+.twin-message.user {
+  justify-self: end;
+  color: var(--ink);
+  background: var(--gold);
+  border-color: var(--gold);
+  border-bottom-right-radius: 5px;
+}
+.twin-message-label {
+  display: block;
+  margin-bottom: 6px;
+  font: 500 0.62rem "IBM Plex Mono", monospace;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+}
+.twin-message.user .twin-message-label {
+  color: rgba(10, 10, 12, 0.62);
+}
+.twin-message p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.twin-typing {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  min-height: 20px;
+}
+.twin-typing i {
+  width: 5px;
+  height: 5px;
+  display: block;
+  background: var(--cyan);
+  border-radius: 50%;
+  animation: twin-bounce 900ms ease-in-out infinite;
+}
+.twin-typing i:nth-child(2) { animation-delay: 120ms; }
+.twin-typing i:nth-child(3) { animation-delay: 240ms; }
+.twin-composer {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px 10px;
+  border-top: 1px solid rgba(245, 241, 232, 0.12);
+}
+.twin-composer input {
+  min-width: 0;
+  flex: 1;
+  color: var(--paper);
+  background: rgba(245, 241, 232, 0.06);
+  border: 1px solid rgba(245, 241, 232, 0.18);
+  border-radius: 11px;
+  font: 400 0.92rem/1.4 "DM Sans", sans-serif;
+  padding: 12px 13px;
+  outline: 0;
+}
+.twin-composer input::placeholder { color: #777d87; }
+.twin-composer input:focus { border-color: var(--gold); }
+.twin-composer button {
+  width: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 11px;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+.twin-composer button:hover:not(:disabled) {
+  background: var(--paper);
+  transform: translate(2px, 2px);
+}
+.twin-composer button:disabled { opacity: 0.42; cursor: not-allowed; }
+.twin-disclaimer {
+  margin: 0;
+  padding: 0 24px 20px;
+  color: #777d87;
+  font-size: 0.72rem;
+}
+.twin-disclaimer button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold);
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.twin-handoff {
+  display: grid;
+  gap: 9px;
+  padding: 16px 24px 10px;
+  border-top: 1px solid rgba(245, 241, 232, 0.12);
+}
+.twin-handoff-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--paper);
+  font: 600 0.82rem/1.3 "Space Grotesk", sans-serif;
+}
+.twin-handoff-heading button {
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(245, 241, 232, 0.08);
+  color: #aeb4bd;
+  cursor: pointer;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+.twin-handoff-step {
+  margin: 0;
+  color: #c9cdd3;
+  font: 500 0.84rem/1.4 "DM Sans", sans-serif;
+}
+.twin-handoff input,
+.twin-handoff textarea {
+  width: 100%;
+  border: 1px solid rgba(245, 241, 232, 0.18);
+  border-radius: 9px;
+  background: rgba(245, 241, 232, 0.055);
+  color: var(--paper);
+  font: 400 0.84rem/1.4 "DM Sans", sans-serif;
+  padding: 10px 12px;
+  outline: 0;
+  resize: vertical;
+}
+.twin-handoff input:focus,
+.twin-handoff textarea:focus {
+  border-color: var(--gold);
+}
+.twin-handoff input::placeholder,
+.twin-handoff textarea::placeholder {
+  color: #777d87;
+}
+.twin-handoff-submit {
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  padding: 11px 13px;
+  background: var(--gold);
+  color: var(--ink);
+  cursor: pointer;
+  font: 700 0.78rem "Space Grotesk", sans-serif;
+}
+.twin-handoff-submit:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+.twin-handoff-error {
+  color: #f0a6a6;
+  font-size: 0.76rem;
+}
+.twin-handoff-review dl {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+}
+.twin-handoff-review {
+  margin: 0 24px 10px;
+  border: 1px solid rgba(245, 241, 232, 0.16);
+  border-radius: 14px;
+  background: rgba(245, 241, 232, 0.045);
+}
+.twin-handoff-review dl div {
+  display: grid;
+  gap: 3px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(245, 241, 232, 0.1);
+}
+.twin-handoff-review dt {
+  color: var(--cyan);
+  font: 500 0.62rem "IBM Plex Mono", monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.twin-handoff-review dd {
+  margin: 0;
+  color: #d2d5da;
+  font: 400 0.84rem/1.45 "DM Sans", sans-serif;
+  overflow-wrap: anywhere;
+}
+.twin-handoff-success {
+  display: grid;
+  gap: 6px;
+  color: #c9d1d7;
+  font-size: 0.82rem;
+}
+.twin-handoff-success strong {
+  color: var(--gold);
+  font: 600 1rem "Space Grotesk", sans-serif;
+}
+.twin-handoff-success button {
+  width: fit-content;
+  margin-top: 5px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold);
+  cursor: pointer;
+  font: 500 0.76rem "IBM Plex Mono", monospace;
+  text-decoration: underline;
+}
+.sent-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(10, 10, 12, 0.78);
+  backdrop-filter: blur(12px);
+  animation: twin-fade-in 180ms ease both;
+}
+.sent-dialog {
+  width: min(460px, 100%);
+  padding: 34px;
+  border: 1px solid rgba(245, 241, 232, 0.18);
+  border-top: 3px solid var(--gold);
+  border-radius: 20px;
+  background: #111216;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45), 12px 12px 0 rgba(27, 182, 201, 0.1);
+  animation: twin-dialog-in 220ms ease both;
+}
+.sent-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--ink);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.sent-dialog h3 {
+  margin: 10px 0 12px;
+  color: var(--paper);
+  font: 600 clamp(1.7rem, 4vw, 2.4rem)/1 "Space Grotesk", sans-serif;
+  letter-spacing: -0.05em;
+}
+.sent-dialog p:not(.eyebrow) {
+  margin: 0 0 24px;
+  color: #b9bec7;
+  line-height: 1.6;
+}
+.sent-dialog .button {
+  cursor: pointer;
+}
+.twin-launcher {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 17px;
+  color: var(--ink);
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(10, 10, 12, 0.24);
+  font: 700 0.78rem/1 "Space Grotesk", sans-serif;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+.floating-tools.has-top-button .twin-launcher {
+  transform: translateX(-12px);
+}
+.twin-launcher:hover {
+  background: var(--paper);
+  box-shadow: 0 16px 36px rgba(10, 10, 12, 0.3);
+  transform: translateY(-4px);
+}
+.floating-tools.has-top-button .twin-launcher:hover {
+  transform: translate(-12px, -4px);
+}
+.twin-launcher:focus-visible,
+.twin-close:focus-visible,
+.twin-composer button:focus-visible,
+.twin-composer input:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+.floating-tools {
+  position: fixed;
+  right: clamp(18px, 3vw, 36px);
+  bottom: clamp(18px, 3vw, 32px);
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transform: none;
+  transition: gap 220ms ease;
+}
+.floating-tools:not(.has-top-button) {
+  gap: 0;
+}
+.back-to-top {
+  width: 66px;
+  justify-content: center;
+  transition:
+    opacity 220ms ease,
+    transform 220ms ease,
+    background 180ms ease,
+    width 220ms ease,
+    padding 220ms ease,
+    border-color 220ms ease;
+}
+.floating-tools:not(.has-top-button) .back-to-top {
+  width: 0;
+  padding-left: 0;
+  padding-right: 0;
+  border-color: transparent;
+}
+@keyframes twin-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes twin-dialog-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes twin-message-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes twin-bounce { 0%, 100% { transform: translateY(0); opacity: 0.45; } 50% { transform: translateY(-3px); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .twin-modal, .twin-dialog, .twin-message, .twin-typing i, .twin-launcher { animation: none; transition: none; }
+}
 .hero {
+  --hero-offset: 82px;
   position: relative;
-  min-height: 680px;
-  margin-top: -82px;
+  min-height: max(680px, calc(100svh + var(--hero-offset)));
+  margin-top: calc(-1 * var(--hero-offset));
   background: var(--ink);
   color: var(--paper);
   overflow: hidden;
 }
 .hero-inner {
-  min-height: 680px;
+  min-height: max(680px, calc(100svh + var(--hero-offset)));
   display: grid;
   grid-template-columns: minmax(0, 1.7fr) minmax(250px, 0.55fr);
   align-items: flex-end;
@@ -1437,9 +1873,7 @@ button {
   color: #6f747d;
 }
 .back-to-top {
-  position: fixed;
-  right: 26px;
-  bottom: 24px;
+  position: static;
   z-index: 15;
   display: inline-flex;
   align-items: center;
@@ -1543,8 +1977,52 @@ button {
   .site-header .wordmark span:last-child {
     display: none;
   }
+  .twin-modal {
+    padding: 14px;
+    place-items: end center;
+  }
+  .twin-dialog {
+    max-height: calc(100dvh - 28px);
+    border-radius: 18px;
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.42), 7px 7px 0 rgba(27, 182, 201, 0.1);
+  }
+  .twin-dialog-header,
+  .twin-messages,
+  .twin-composer,
+  .twin-handoff {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .twin-handoff-review {
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+  .twin-launcher {
+    width: 50px;
+    height: 50px;
+    justify-content: center;
+    padding: 0;
+  }
+  .sent-dialog {
+    padding: 26px;
+    border-radius: 18px;
+  }
+  .back-to-top {
+    padding: 9px 11px;
+  }
+  .floating-tools:not(.has-top-button) .back-to-top {
+    padding: 0;
+  }
+  .floating-tools {
+    right: 16px;
+    bottom: 16px;
+    gap: 10px;
+  }
+  .twin-launcher span {
+    display: none;
+  }
   .hero {
-    margin-top: -92px;
+    --hero-offset: 92px;
   }
   .hero-inner {
     padding-top: 158px;

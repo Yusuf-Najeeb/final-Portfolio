@@ -4,8 +4,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "8 min read",
-    "summary": "Get data directly without APIs or CSV files Web Scraping, Data Cleaning, and Visualization Let’s explore web scraping, a fundamental skill for data scientists. Data can be extracted directly from web pages, and the proce",
-    "href": "https://medium.com/@yusnaj21/web-scraping-8bbba2c4f4b0?source=rss-92747662fcc4------2",
+    "summary": "Let’s explore web scraping, a fundamental skill for data scientists. Data can be extracted directly from web pages, and the process is relatively straightforward once you understand what you’re looking for.",
+    "href": "https://medium.com/@yusnaj21/web-scraping-8bbba2c4f4b0",
     "image": "https://cdn-images-1.medium.com/max/1024/1*Po9CGmRXPoU-Cp9leDIbuA.png"
   },
   {
@@ -13,8 +13,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "7 min read",
-    "summary": "Unmasking the secrets of Data Science Toolkit Learning with otto Within the span of 3–4 weeks, I have covered a lot of material on Algorithms and Big-O notation, and Data Structures, namely Arrays, Linked Lists, Stacks,",
-    "href": "https://medium.com/@yusnaj21/data-structure-for-data-science-c88c0e6a16ed?source=rss-92747662fcc4------2",
+    "summary": "Within the span of 3–4 weeks, I have covered a lot of material on Algorithms and Big-O notation, and Data Structures, namely Arrays, Linked Lists, Stacks, Queues, Hash Maps, Recursion, Binary Search Trees, Sorting,…",
+    "href": "https://medium.com/@yusnaj21/data-structure-for-data-science-c88c0e6a16ed",
     "image": "https://cdn-images-1.medium.com/max/1024/1*uCYzgJw-jXjkrCbF3sh-Dw.png"
   },
   {
@@ -22,8 +22,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "12 min read",
-    "summary": "Today’s workload is tomorrow’s warm-up DSA, Algorithm & UMPIRE Framework It’s easy to celebrate a successful product launch: the features work, user stories are fulfilled, end-to-end tests pass, and the first 10 or 100 u",
-    "href": "https://medium.com/@yusnaj21/the-cost-of-solving-problems-the-wrong-way-in-engineering-99b5d32acc9d?source=rss-92747662fcc4------2",
+    "summary": "It’s easy to celebrate a successful product launch: the features work, user stories are fulfilled, end-to-end tests pass, and the first 10 or 100 users are happy. This is a sign you’ve done a good job. But have you…",
+    "href": "https://medium.com/@yusnaj21/the-cost-of-solving-problems-the-wrong-way-in-engineering-99b5d32acc9d",
     "image": "https://cdn-images-1.medium.com/max/1024/1*QA_X0-z9WR6ZxfdlXP6UBA.png"
   },
   {
@@ -31,8 +31,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "6 min read",
-    "summary": "Exploring the power of grouping, aggregation, and visualization. I now know how to collect, clean, transform, and visualize data using tools like Matplotlib and other plotting libraries. So, what’s next? That’s an intere",
-    "href": "https://medium.com/@yusnaj21/numbers-have-stories-too-f160408b63fe?source=rss-92747662fcc4------2",
+    "summary": "I now know how to collect, clean, transform, and visualize data using tools like Matplotlib and other plotting libraries. So, what’s next?",
+    "href": "https://medium.com/@yusnaj21/numbers-have-stories-too-f160408b63fe",
     "image": "https://cdn-images-1.medium.com/max/1024/1*Tm8NPxMFGlJP0pltPa8FPA.png"
   },
   {
@@ -40,8 +40,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "10 min read",
-    "summary": "From Data Cleaning to Meaningful Insights Whenever we analyze data, we want reliable insights and findings that lead to meaningful conclusions and guide us toward the right actions. But how can we trust the results we ge",
-    "href": "https://medium.com/@yusnaj21/data-storytelling-f3074b6c8db8?source=rss-92747662fcc4------2",
+    "summary": "Whenever we analyze data, we want reliable insights and findings that lead to meaningful conclusions and guide us toward the right actions. But how can we trust the results we get from our data?",
+    "href": "https://medium.com/@yusnaj21/data-storytelling-f3074b6c8db8",
     "image": "https://cdn-images-1.medium.com/max/1024/1*yCn6lwalmnUDzFaVSw7g4Q.png"
   },
   {
@@ -49,26 +49,26 @@
     "type": "Article",
     "date": "2026",
     "readTime": "13 min read",
-    "summary": "How data moves from raw records to meaningful insights and business decisions Data Analyst Toolkit Set A successful business understands its customers. The relationship is mutually beneficial: businesses thrive when cust",
-    "href": "https://medium.com/@yusnaj21/sql-pandas-numpy-the-data-analyst-toolkit-686d05c1b258?source=rss-92747662fcc4------2",
+    "summary": "A successful business understands its customers. The relationship is mutually beneficial: businesses thrive when customers find value in their products or services, and customers remain satisfied when their needs are…",
+    "href": "https://medium.com/@yusnaj21/sql-pandas-numpy-the-data-analyst-toolkit-686d05c1b258",
     "image": "https://cdn-images-1.medium.com/max/1024/1*wNgOcQUdzNanl3hntTNU6Q.png"
   },
   {
     "title": "Beyond the Grades: Understanding Student Performance",
-    "type": "Article",
+    "type": "Research",
     "date": "2026",
     "readTime": "5 min read",
-    "summary": "Beyond the Grades: What we need to know What examination results leave unanswered. Nigerian student performance “Back in my day, we worked with libraries, books, and pens. The JAMB cut-off mark was 200 and above. We had",
-    "href": "https://medium.com/@yusnaj21/beyond-the-grades-understanding-student-performance-12c565acbb5e?source=rss-92747662fcc4------2",
+    "summary": "That’s a typical Nigerian parent expressing dissatisfaction with the examination result presented by their child.",
+    "href": "https://medium.com/@yusnaj21/beyond-the-grades-understanding-student-performance-12c565acbb5e",
     "image": "https://cdn-images-1.medium.com/max/1024/1*PRqQbSdzoCmYIeSmC4xk-g.png"
   },
   {
     "title": "Why Research Feels So Hard",
-    "type": "Article",
+    "type": "Research",
     "date": "2026",
     "readTime": "8 min read",
-    "summary": "Learning to approach research with curiosity, not fear The Dilemma of a First-Time Researcher Research! I know what it feels like to snap at the mere mention of it. It almost sounds like a dog whistle to those of us who",
-    "href": "https://medium.com/@yusnaj21/why-research-feels-so-hard-69bb45083741?source=rss-92747662fcc4------2",
+    "summary": "I know what it feels like to snap at the mere mention of it. It almost sounds like a dog whistle to those of us who struggle with it: I don’t have the patience, time, or skills to indulge in it. I have given myself all…",
+    "href": "https://medium.com/@yusnaj21/why-research-feels-so-hard-69bb45083741",
     "image": "https://cdn-images-1.medium.com/max/1024/1*la4nDvpcw2EI38J0K3ZBAQ.png"
   },
   {
@@ -76,8 +76,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "8 min read",
-    "summary": "Modules, file handling, exceptions, virtual environments, and SQL — putting the Python essentials together. Python toolkit and SQL In this article, I’ll walk through modules, file handling, virtual environments, exceptio",
-    "href": "https://medium.com/@yusnaj21/from-modules-to-sql-expanding-my-python-toolkit-b50ede271328?source=rss-92747662fcc4------2",
+    "summary": "Modules, file handling, exceptions, virtual environments, and SQL — putting the Python essentials together.",
+    "href": "https://medium.com/@yusnaj21/from-modules-to-sql-expanding-my-python-toolkit-b50ede271328",
     "image": "https://cdn-images-1.medium.com/max/1024/1*6l1JqSQuTyvJ7ovPp7fm-Q.png"
   },
   {
@@ -85,8 +85,8 @@
     "type": "Article",
     "date": "2026",
     "readTime": "15 min read",
-    "summary": "Exploring how classes, objects, and OOP principles bring data structures to life in Python As a sequel to my last article on Data Science, its tools, and Python programming, this week takes me further into the world of p",
-    "href": "https://medium.com/@yusnaj21/data-structures-with-object-oriented-programming-in-python-1cfac3e7a673?source=rss-92747662fcc4------2",
+    "summary": "Exploring how classes, objects, and OOP principles bring data structures to life in Python",
+    "href": "https://medium.com/@yusnaj21/data-structures-with-object-oriented-programming-in-python-1cfac3e7a673",
     "image": "https://cdn-images-1.medium.com/max/1024/1*jbbX9z8Uyp6-jMJzGqs6WQ.png"
   }
 ]

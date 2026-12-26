@@ -16,13 +16,20 @@ export default function Writing() {
   useEffect(() => {
     if (articles.length > 1) {
       const now = new Date();
-      const monthKey = `${now.getUTCFullYear()}-${now.getUTCMonth()}`;
-      const monthHash = Array.from(monthKey).reduce(
+      const dayOfWeek = now.getUTCDay() || 7;
+      const thursday = new Date(now);
+      thursday.setUTCDate(now.getUTCDate() + 4 - dayOfWeek);
+      const yearStart = new Date(Date.UTC(thursday.getUTCFullYear(), 0, 1));
+      const weekNumber = Math.ceil(
+        ((thursday.getTime() - yearStart.getTime()) / 86400000 + 1) / 7,
+      );
+      const weekKey = `${thursday.getUTCFullYear()}-${weekNumber}`;
+      const weekHash = Array.from(weekKey).reduce(
         (total, character) => total + character.charCodeAt(0),
         0,
       );
 
-      setFeaturedIndex(monthHash % articles.length);
+      setFeaturedIndex(weekHash % articles.length);
     }
   }, []);
   return (

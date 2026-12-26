@@ -6,7 +6,7 @@ export default function BackToTop({ visible }: BackToTopProps) {
       href="#top"
       aria-label="Back to top"
     >
-      <span>↑</span> Top
+      <span>↑</span>
     </a>
   );
 }
