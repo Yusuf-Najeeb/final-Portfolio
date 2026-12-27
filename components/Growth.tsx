@@ -4,11 +4,11 @@ export default function Growth() {
       <div className="wrap">
         <div className="growth-intro">
           <div>
-            <h2>Notes from the Workbench...</h2>
+            <h2>More range. More responsibility</h2>
           </div>
           <p className="growth-summary">
-            What I'm learning in public: data science, algorithms and the
-            thinking behind efficient code.
+            The work has moved from making interfaces work to understanding the
+            systems, data, and decisions underneath them.
           </p>
         </div>
         <div className="growth-track">
@@ -31,7 +31,7 @@ export default function Growth() {
           <article className="growth-step step-systems">
             <div className="growth-step-top">
               <span className="growth-number">02</span>
-              <span className="growth-year">2024 — now</span>
+              <span className="growth-year">2024 — 2025</span>
             </div>
             <h3>Production systems</h3>
             <p>
@@ -48,7 +48,7 @@ export default function Growth() {
           <article className="growth-step step-horizon">
             <div className="growth-step-top">
               <span className="growth-number">03</span>
-              <span className="growth-year">Next horizon</span>
+              <span className="growth-year">Now</span>
             </div>
             <h3>Intelligent products</h3>
             <p>
@@ -59,7 +59,6 @@ export default function Growth() {
             <div className="growth-tags">
               <span>AI engineering</span>
               <span>Data science</span>
-              <span>Learning in public</span>
             </div>
           </article>
         </div>

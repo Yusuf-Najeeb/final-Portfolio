@@ -7,7 +7,9 @@ export default function Writing() {
   const [featuredIndex, setFeaturedIndex] = useState(0);
   const articlesPerPage = 3;
   const featuredArticle = articles[featuredIndex] ?? articles[0];
-  const remainingArticles = articles.filter((_, index) => index !== featuredIndex);
+  const remainingArticles = articles.filter(
+    (_, index) => index !== featuredIndex,
+  );
   const pageCount = Math.ceil(remainingArticles.length / articlesPerPage);
   const visibleArticles = remainingArticles.slice(
     (writingPage - 1) * articlesPerPage,
@@ -37,16 +39,16 @@ export default function Writing() {
       <div className="wrap">
         <div className="section-heading">
           <div>
-            <h2>Research, notes, and useful questions.</h2>
+            <h2>Notes from the workbench...</h2>
           </div>
           <p className="section-note">
-            A growing library of technical writing from the workbench: things
-            I&apos;m building, testing, and trying to understand.
+            What I'm learning in public: data science, algorithms and the
+            thinking behind efficient code.
           </p>
         </div>
         <div className="writing-feature">
           <div>
-            <span>Featured research</span>
+            <span>Featured writings</span>
             <h3>{featuredArticle.title}</h3>
             <p>{featuredArticle.summary}</p>
             <a

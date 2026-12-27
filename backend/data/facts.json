@@ -1,26 +1,24 @@
 {
   "full_name": "Najeeb Yusuf",
   "name": "Najeeb",
-  "current_role": "AI Engineer, Data Scientist, and Full-Stack Developer",
+  "current_role": "AI Engineer and Full-Stack Developer",
   "location": "Abuja, Nigeria",
   "email": "yusnaj21@gmail.com",
   "linkedin": "linkedin.com/in/najeeb-yusuf-muhammad",
-  "portfolio": "najeeb.ulla.vercel.app",
-  "years_experience": 5,
+  "portfolio": "najeeb-ulla.vercel.app",
+  "years_experience": "3+",
   "specialties": [
     "AI Engineering",
-    "Data Science and Analysis",
-    "Full-Stack Development",
     "Agentic AI",
     "Generative AI",
     "RAG Pipelines",
-    "MLOps",
     "Backend Systems",
+    "Full-Stack Development",
     "React and Next.js",
     "Python and FastAPI",
-    "Data-Informed Product Decisions"
+    "Data Analysis (in training)"
   ],
-  "training_context": "Recent data science training has expanded Najeeb's work into data analysis, predictive AI, machine-learning workflows, and analytics.",
+  "training_context": "Currently building a data science foundation through the DataraFlow Data Science Internship, working with SQL, Pandas, NumPy, Matplotlib and Seaborn, including an analysis of UN Comtrade trade data.",
   "education": [
     {
       "degree": "Bachelor's degree in Biology, General",
@@ -30,14 +28,14 @@
     {
       "degree": "Computer Science Diploma",
       "institution": "University of Abuja",
-      "year": "2026-2027"
+      "year": "2026-2027 (in progress)"
     }
   ],
   "experience": [
     {
       "organization": "Generative Artificial Intelligence Academy (GAIA)",
       "role": "Full-Stack Developer",
-      "period": "October 2024-Present"
+      "period": "October 2024-2025 (ended)"
     },
     {
       "organization": "Astound Innovation Hub",
@@ -52,21 +50,21 @@
     {
       "organization": "Smart Kids Zone",
       "role": "Operations Manager",
-      "period": "August 2020-July 2023"
+      "period": "August 2020-July 2023",
+      "mention_only_if_asked": true
     }
   ],
   "featured_projects": [
-    "Mortgage AI Advisory Platform",
-    "Meridian Electronics AI Backend",
-    "Bitmedics health-management system"
+    "Mortgage AI Advisory Platform (proof of concept built under NDA; no links; share no client or confidential details)",
+    "Meridian Electronics AI Assistant (integrated the provided MCP tools with the OpenAI SDK; added his own checkout authorization step and human handoff; did not build the MCP server)",
+    "Bitmedics health-management system (contributed frontend components)"
   ],
   "certifications": [
     "Agentic AI Engineer Mastery with Andela",
-    "IT Support Specialist",
     "Introduction to AI and Machine Learning on Google Cloud",
-    "Programming Foundations: Fundamentals",
-    "Programming Foundations: Databases",
-    "Succeeding in Web Development: Full Stack and Front End",
-    "HTML Essential Training"
-  ]
+    "Succeeding in Web Development: Full Stack and Front End"
+  ],
+  "community": ["GDG Gwagwalada", "GDG Abuja", "OSCA Abuja"],
+  "community_since": 2022,
+  "availability": "Open to remote, part-time and contract work in AI engineering and full-stack development. Replies within 48 hours."
 }
